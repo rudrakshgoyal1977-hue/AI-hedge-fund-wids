@@ -17,3 +17,14 @@ Read [`resources/week1.md`](../resources/week1.md) first.
 
 ## Submit
 Push to your repo and share the link in the group before the Week 1 check-in.
+
+## Implementation
+
+- Completed the `get_ratios()` function using Yahoo Finance.
+- Retrieved P/E ratio, net profit margin, and debt-to-equity ratio for NSE-listed companies.
+- Converted profit margins into percentages and handled missing values using `None`.
+- Enabled the agent to compare TCS and Infosys using retrieved financial data rather than assumptions.
+
+## Key Learnings
+
+Understood LLM tool calling, financial data retrieval, structured output generation, and the importance of grounding AI responses in actual financial data to reduce hallucinations.
